@@ -1,4 +1,4 @@
-# FWE 용강 제조 공정 실시간 이상 탐지 시스템
+# 오토인코더를 사용한 용강 제조 공정 실시간 이상 탐지 시스템
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red.svg)](https://pytorch.org)
